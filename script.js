@@ -19,11 +19,11 @@ let imageState = 0;
 if (profileImg) {
     profileImg.addEventListener('click', function() {
         imageState = (imageState + 1) % 2;
-        if (imageState === 1) {
-            this.style.filter = 'grayscale(100%)';
-        } else {
-            this.style.filter = 'grayscale(0%)';
-        }
+        // if (imageState === 1) {
+        //     this.style.filter = 'grayscale(100%)';
+        // } else {
+        //     this.style.filter = 'grayscale(0%)';
+        // }
     });
 }
 
@@ -77,7 +77,7 @@ const observer = new IntersectionObserver(function(entries) {
 }, observerOptions);
 
 // Observe all animated elements
-document.querySelectorAll('.publication, .education-item, .news-item').forEach(el => {
+document.querySelectorAll('.publication, .experience-item, .news-item').forEach(el => {
     observer.observe(el);
 });
 
